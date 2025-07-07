@@ -1,14 +1,13 @@
 # Hello, I'm Allan Hoang
-<a href="https://linkedin.com/allan-hoang"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://linkedin.com/in/allan-hoang"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-[Brief Introduction - Remove this afterwards]
+[Brief Introduction]
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+I am a current student at the University of Texas at Dallas.
 
 ## Objective
-[Provide Objective - Remove this afterwards]]
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+I am a Computer Science major exploring various pathways within cybersecurity. As I continue to build my technical skills and gain hands-on experience, I’m particularly interested in roles across both defensive (blue team) and offensive (red team) operations, whether as an engineer or analyst. I am eager to contribute to a mission-driven organization while refining my focus within the cybersecurity field.
 
 ## Skills
 [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
