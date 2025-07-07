@@ -3,11 +3,11 @@
 
 [Brief Introduction]
 
-I am a current student at the University of Texas at Dallas.
+My name is Allan Hoang. I’m a Computer Science student at the University of Texas at Dallas with a growing interest in cybersecurity. I’m drawn to both red team and blue team roles because I enjoy learning how systems can be both protected and tested. I work well with others, stay curious, and am always eager to improve my skills. I value integrity, protecting people, and finding new ways to solve problems. I’m excited to start gaining hands-on experience and contribute to a team focused on building safer technology.
 
 ## Objective
 
-I am a Computer Science major exploring various pathways within cybersecurity. As I continue to build my technical skills and gain hands-on experience, I’m particularly interested in roles across both defensive (blue team) and offensive (red team) operations, whether as an engineer or analyst. I am eager to contribute to a mission-driven organization while refining my focus within the cybersecurity field.
+I will continue building my technical skills and gain hands-on experience for both defensive and offensive operations. I will get more certifications like Network+ and Security+, and update this portfolio and resume.
 
 ## Skills
 [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
