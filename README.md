@@ -57,3 +57,4 @@ I am a Computer Science major exploring various pathways within cybersecurity. A
 ## Projects
 - Detection Lab
 - SOC Automation Project
+- Test Project
