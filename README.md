@@ -10,12 +10,12 @@ My name is Allan Hoang. I’m a Computer Science student at the University of Te
 I will continue building my technical skills and gain hands-on experience for both defensive and offensive operations. I will get more certifications like Network+ and Security+, and update this portfolio and resume.
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+[Provide skills and the associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
+| Cybersecurity Auditing and Compliance Skills (NIST CSF, PCI DSS, GDPR) | <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>|
+| Security Risk Analysis & Reporting | <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>|
 | Security Automation with Shuffle SOAR         | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
 | Case Management with TheHive                  | SOC Automation Lab|
@@ -55,6 +55,6 @@ I will continue building my technical skills and gain hands-on experience for bo
 </div>
 
 ## Projects
-- Detection Lab
+- <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>
 - SOC Automation Project
 - Test Project
