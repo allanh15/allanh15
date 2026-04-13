@@ -55,11 +55,13 @@ The <b>Google Cybersecurity Certificate (In Progress)</b> will teach me hands-on
 
 ## Certifications
 
+- **AWS Certified Cloud Practitioner** – 2026  
 - **Google Cybersecurity Professional Certificate** – In Progress (Expected 2026)  
 - **CompTIA Security+** – In Progress (Expected 2026)  
 - **CompTIA Network+** – Planned  
 
 <div>
+    <img src="https://img.shields.io/badge/-AWS%20Cloud%20Practitioner-FF9900?&style=for-the-badge&logo=amazonaws&logoColor=white" />
     <img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certificate%20(In%20Progress)-4285F4?&style=for-the-badge&logo=Google&logoColor=white" />
     <img src="https://img.shields.io/badge/-Security%2B%20(In%20Progress)-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
     <img src="https://img.shields.io/badge/-Network%2B%20(In%20Progress)-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
