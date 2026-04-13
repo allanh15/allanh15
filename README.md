@@ -62,9 +62,7 @@ The <b>Google Cybersecurity Certificate (In Progress)</b> will teach me hands-on
 - **CompTIA Network+** – Planned  
 
 <div>
-    <a href="https://raw.githubusercontent.com/allanh15/allanh15/main/AWS_Certified_Cloud_Practitioner_Certificate.pdf" target="_blank">
-      <img src="https://img.shields.io/badge/-AWS%20Cloud%20Practitioner-FF9900?&style=for-the-badge&logo=amazonaws&logoColor=white" />
-    </a>
+    <img src="https://img.shields.io/badge/-AWS%20Cloud%20Practitioner-FF9900?&style=for-the-badge&logo=amazonaws&logoColor=white" />
     <img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certificate%20(In%20Progress)-4285F4?&style=for-the-badge&logo=Google&logoColor=white" />
     <img src="https://img.shields.io/badge/-Security%2B%20(In%20Progress)-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
     <img src="https://img.shields.io/badge/-Network%2B%20(In%20Progress)-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
