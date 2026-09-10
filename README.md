@@ -11,8 +11,6 @@ My major in Computer Science has led me to develop a passion for cybersecurity, 
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| Foundational Data Structures & Algorithms (C++)    | <a href="https://github.com/allanh15/Tic-Tac-Toe">Tic-Tac-Toe</a> |
-| Web Development (HTML, CSS, JavaScript)    | <a href="https://github.com/allanh15/Valentines-Day-Card">Valentine's Day Card Website</a> |
 | Cybersecurity Auditing and Compliance Skills (NIST CSF, PCI DSS, GDPR)    | <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>|
 | Security Risk Analysis & Reporting    | <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>|
 | SIEM Monitoring & Threat Analysis (In Progress)    | Coursework / Labs |
@@ -59,7 +57,6 @@ The <b>Google Cybersecurity Certificate (In Progress)</b> will teach me hands-on
   <sub>Verification ID: <a href="https://aws.amazon.com/verification">0adc2988bf5341029c8d51711efbce1b</a></sub>
 - **Google Cybersecurity Professional Certificate** – In Progress (Expected 2026)  
 - **CompTIA Security+** – In Progress (Expected 2026)  
-- **CompTIA Network+** – Planned  
 
 <div>
     <img src="https://img.shields.io/badge/-AWS%20Cloud%20Practitioner-FF9900?&style=for-the-badge&logo=amazonaws&logoColor=white" />
@@ -69,7 +66,5 @@ The <b>Google Cybersecurity Certificate (In Progress)</b> will teach me hands-on
 </div>
 
 ## Projects
-- <a href="https://github.com/allanh15/TicTacToe">Tic-Tac-Toe (C++)</a>
-- <a href="https://github.com/allanh15/Valentines-Day-Card">Valentine’s Day Card Website</a> 
 - <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>
 
