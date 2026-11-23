@@ -46,7 +46,7 @@ Internships in cloud engineering, cloud security, or software engineering.
 - **AWS Certified Cloud Practitioner** – 2026  
   <sub>Verification ID: <a href="https://aws.amazon.com/verification">0adc2988bf5341029c8d51711efbce1b</a></sub>
 - **Google Cybersecurity Professional Certificate** – In Progress (Expected 2026)  
-- **CompTIA Security+** – In Progress (Expected 2026)  
+- **CompTIA Security+** – In Progress 
 
 <div>
     <img src="https://img.shields.io/badge/-AWS%20Cloud%20Practitioner-FF9900?&style=for-the-badge&logo=amazonaws&logoColor=white" />
