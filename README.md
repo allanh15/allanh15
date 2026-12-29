@@ -4,7 +4,7 @@
 I'm a Computer Science student at the University of Texas at Dallas focused on cloud and security. I enjoy building backend systems and learning how to deploy and secure them in the cloud. I work well with others, stay curious, and am always eager to improve my skills. I value integrity, protecting peoples information, and finding new ways to solve problems. I’m excited to start gaining hands-on experience and contribute to a team focused on building safer technology.
 
 ## Currently
-- Building a Security Event Monitor: a Java/Spring Boot REST API that detects brute-force login attempts, to be deployed on AWS
+- Deploying my Security Event Monitor to AWS
 - Competing on UTD's CyberForce team
 - Completing Google Cybersecurity Professional Certificate 
 - Studying for CompTIA Security+
@@ -13,6 +13,7 @@ I'm a Computer Science student at the University of Texas at Dallas focused on c
 Internships in cloud engineering, cloud security, or software engineering.
 
 ## Projects
+- Security Event Monitor (repo coming soon) – Java/Spring Boot API that detects brute-force logins and emails an alert.
 - <a href="https://github.com/allanh15/Everything-Ranker">Everything Ranker</a> – Team project (CS 3354). Java/SQLite list-ranking app; I built the edit and browse/search list features and wrote 33 test cases.
 - <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a> – Security audit using NIST CSF with PCI DSS, GDPR, and SOC 2 gap analysis.
 
@@ -20,6 +21,7 @@ Internships in cloud engineering, cloud security, or software engineering.
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
+| REST APIs, Threat Detection & API Security    | Security Event Monitor|
 | Java Development, SQL & Software Testing    | <a href="https://github.com/allanh15/Everything-Ranker">Everything Ranker</a>|
 | Cybersecurity Auditing and Compliance Skills (NIST CSF, PCI DSS, GDPR)    | <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>|
 | Security Risk Analysis & Reporting    | <a href="https://github.com/allanh15/Internal-Security-Audit">Internal Security Audit</a>|
@@ -30,6 +32,8 @@ Internships in cloud engineering, cloud security, or software engineering.
 <div>
     <img src="https://img.shields.io/badge/-C++-00599C?&style=for-the-badge&logo=c%2B%2B&logoColor=white" />
     <img src="https://img.shields.io/badge/-Java-ED8B00?&style=for-the-badge&logo=openjdk&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Spring%20Boot-6DB33F?&style=for-the-badge&logo=springboot&logoColor=white" />
+    <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?&style=for-the-badge&logo=postgresql&logoColor=white" />
     <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?&style=for-the-badge&logo=javascript&logoColor=black" />
     <img src="https://img.shields.io/badge/-HTML5-E34F26?&style=for-the-badge&logo=html5&logoColor=white" />
     <img src="https://img.shields.io/badge/-CSS3-1572B6?&style=for-the-badge&logo=css3&logoColor=white" />
